@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: wendy-renee-bourgeois
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
